@@ -1,54 +1,54 @@
 {
-  "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "pablo",
-  "main": "src/index.ts",
-  "compatibility_date": "2026-01-31",
-  // "compatibility_flags": [
-  //   "nodejs_compat"
-  // ],
-  // "vars": {
-  //   "MY_VAR": "my-variable"
-  // },
-  // "kv_namespaces": [
-  //   {
-  //     "binding": "MY_KV_NAMESPACE",
-  //     "id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
-  //   }
-  // ],
-  // "r2_buckets": [
-  //   {
-  //     "binding": "MY_BUCKET",
-  //     "bucket_name": "my-bucket"
-  //   }
-  // ],
-  // "d1_databases": [
-  //   {
-  //     "binding": "MY_DB",
-  //     "database_name": "my-database",
-  //     "database_id": ""
-  //   }
-  // ],
-  // "ai": {
-  //   "binding": "AI"
-  // },
-  // "observability": {
-  //   "enabled": true,
-  //   "head_sampling_rate": 1
-  // }
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "pablo",
+	"main": "src/index.ts",
+	"compatibility_date": "2026-01-31",
+	// "compatibility_flags": [
+	//   "nodejs_compat"
+	// ],
+	// "vars": {
+	//   "MY_VAR": "my-variable"
+	// },
+	// "kv_namespaces": [
+	//   {
+	//     "binding": "MY_KV_NAMESPACE",
+	//     "id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+	//   }
+	// ],
+	// "r2_buckets": [
+	//   {
+	//     "binding": "MY_BUCKET",
+	//     "bucket_name": "my-bucket"
+	//   }
+	// ],
+	// "d1_databases": [
+	//   {
+	//     "binding": "MY_DB",
+	//     "database_name": "my-database",
+	//     "database_id": ""
+	//   }
+	// ],
+	// "ai": {
+	//   "binding": "AI"
+	// },
+	// "observability": {
+	//   "enabled": true,
+	//   "head_sampling_rate": 1
+	// }
   "vars": {
-    "REPORTS_ENCRYPTION_KEY": "U4GoKvTWrpBoCGS2T/ECbvs6idWDpAWhwO2grjRvb8k="
-  },
-  "r2_buckets": [
-    {
-      "binding": "REPORTS_BUCKET",
-      "bucket_name": "pablo"
-    }
-  ],
-  "d1_databases": [
-    {
-      "binding": "REPORTS_DB",
-      "database_name": "pablo_reports",
-      "database_id": "d0ec1327-1418-442d-ba05-afe30b869e4b"
-    }
-  ]
+		"REPORTS_ENCRYPTION_KEY": "WjK8pYVbeT5NlXntORwcbL1cYoyd+fN3bvOn/sDiKI8="
+	},
+	"r2_buckets": [
+		{
+			"bucket_name": "pablodev",
+			"binding": "REPORTS_BUCKET"
+		}
+	],
+	"d1_databases": [
+		{
+			"binding": "REPORTS_DB",
+			"database_name": "pablo_reports_dev",
+			"database_id": "3db27dc3-1fe3-4f35-afd9-c2a7da38a4df"
+		}
+	]
 }

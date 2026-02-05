@@ -10,8 +10,8 @@
       "DOM",
       "WebWorker"
     ],
-    "types": ["@cloudflare/workers-types"],
     "jsx": "react-jsx",
     "jsxImportSource": "hono/jsx"
   },
+  "exclude": ["drizzle.d1.config.ts"]
 }
