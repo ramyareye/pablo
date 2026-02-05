@@ -1,0 +1,192 @@
+{
+  "info": {
+    "name": "PABLO Reports API",
+    "_postman_id": "b9d4b52d-2f0f-4a89-87f0-0f1a7b6a9d3d",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8787"
+    }
+  ],
+  "item": [
+    {
+      "name": "Victim / Killed",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Accept", "value": "application/json" }],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            { "key": "fullName", "value": "Unknown", "type": "text" },
+            { "key": "age", "value": "Approx. 22", "type": "text" },
+            { "key": "gender", "value": "Female", "type": "text" },
+            { "key": "dateOfDeath", "value": "2023-10-05", "type": "text" },
+            { "key": "locationCity", "value": "Tehran", "type": "text" },
+            { "key": "locationArea", "value": "Enghelab", "type": "text" },
+            {
+              "key": "locationCoordinates",
+              "value": "35.7000, 51.4000",
+              "type": "text"
+            },
+            {
+              "key": "circumstances",
+              "value": "Reportedly shot during protest. Details need verification.",
+              "type": "text"
+            },
+            {
+              "key": "allegedResponsibleForce",
+              "value": "Unknown",
+              "type": "text"
+            },
+            { "key": "sourceOfInfo", "value": "witness", "type": "text" },
+            {
+              "key": "sourceDetails",
+              "value": "On-site witness",
+              "type": "text"
+            },
+            {
+              "key": "relationshipToVictim",
+              "value": "Friend",
+              "type": "text"
+            },
+            { "key": "photo", "type": "file", "src": "" },
+            { "key": "video", "type": "file", "src": "" },
+            { "key": "deathCertificate", "type": "file", "src": "" },
+            { "key": "burialRecord", "type": "file", "src": "" }
+          ]
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/reports/victims",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "reports", "victims"]
+        }
+      }
+    },
+    {
+      "name": "Detained / Missing",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Accept", "value": "application/json" }],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            { "key": "fullName", "value": "Ali Rezaei", "type": "text" },
+            { "key": "dateLastSeen", "value": "2023-11-12", "type": "text" },
+            {
+              "key": "placeLastSeen",
+              "value": "Shiraz, Zand Blvd",
+              "type": "text"
+            },
+            { "key": "arrestingAuthority", "value": "Unknown", "type": "text" },
+            { "key": "status", "value": "missing", "type": "text" },
+            { "key": "detentionFacility", "value": "Unknown", "type": "text" },
+            { "key": "charges", "value": "", "type": "text" },
+            { "key": "lastContactDate", "value": "2023-11-12", "type": "text" },
+            { "key": "healthConcerns", "value": "yes", "type": "text" },
+            {
+              "key": "healthConcernsDetails",
+              "value": "Asthma, needs medication.",
+              "type": "text"
+            },
+            {
+              "key": "familyContact",
+              "value": "Email: family@example.com, Signal: +1-555-123-4567",
+              "type": "text"
+            },
+            { "key": "arrestNotice", "type": "file", "src": "" },
+            { "key": "courtDocuments", "type": "file", "src": "" },
+            { "key": "messages", "type": "file", "src": "" },
+            { "key": "media", "type": "file", "src": "" }
+          ]
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/reports/detentions",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "reports", "detentions"]
+        }
+      }
+    },
+    {
+      "name": "Perpetrator Identification",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Accept", "value": "application/json" }],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "nameOrAlias",
+              "value": "Unknown officer with scar",
+              "type": "text"
+            },
+            { "key": "role", "value": "commander", "type": "text" },
+            { "key": "organizationUnit", "value": "Unit 3", "type": "text" },
+            { "key": "rankOrPosition", "value": "Captain", "type": "text" },
+            {
+              "key": "locationTimeframe",
+              "value": "Tehran, Sep-Oct 2023",
+              "type": "text"
+            },
+            {
+              "key": "actionsAllegedlyCommitted",
+              "value": "Ordered use of force against protesters.",
+              "type": "text"
+            },
+            { "key": "knowledgeSource", "value": "witness", "type": "text" },
+            { "key": "photos", "type": "file", "src": "" },
+            { "key": "videos", "type": "file", "src": "" },
+            { "key": "orders", "type": "file", "src": "" },
+            { "key": "publicStatements", "type": "file", "src": "" }
+          ]
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/reports/perpetrators",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "reports", "perpetrators"]
+        }
+      }
+    },
+    {
+      "name": "Witness Testimony",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Accept", "value": "application/json" }],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            { "key": "isEyewitness", "value": "yes", "type": "text" },
+            { "key": "eventType", "value": "shooting", "type": "text" },
+            { "key": "eventDate", "value": "2023-10-05", "type": "text" },
+            {
+              "key": "eventLocation",
+              "value": "Tehran, Enghelab",
+              "type": "text"
+            },
+            {
+              "key": "narrative",
+              "value": "I saw security forces fire into the crowd. Several people fell.",
+              "type": "text"
+            },
+            { "key": "victimsObserved", "value": "3-5", "type": "text" },
+            {
+              "key": "identifiableUnits",
+              "value": "Dark uniforms with shield logo",
+              "type": "text"
+            },
+            { "key": "weaponsUsed", "value": "yes", "type": "text" },
+            { "key": "video", "type": "file", "src": "" },
+            { "key": "audio", "type": "file", "src": "" },
+            { "key": "photos", "type": "file", "src": "" }
+          ]
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/reports/witnesses",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "reports", "witnesses"]
+        }
+      }
+    }
+  ]
+}
